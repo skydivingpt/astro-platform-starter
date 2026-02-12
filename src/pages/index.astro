@@ -1,19 +1,79 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import Markdown from '../components/Markdown.astro';
-
-const explainer = `
-An Astro website can go way beyond static pages - on the right platform.
-
-Netlify supports not only [Streaming SSR](https://docs.astro.build/en/guides/server-side-rendering/#html-streaming) and fast [Edge Middleware](https://docs.astro.build/en/guides/middleware/), but also [on-demand revalidation](https://www.netlify.com/blog/cache-tags-and-purge-api-on-netlify/) and [stale-while-revalidate](https://www.netlify.com/blog/swr-and-fine-grained-cache-control/). 
-Any page or data can be rebuilt only when needed, without site visitors ever getting a performance hit.
-`;
 ---
 
-<Layout title="Welcome to Astro.">
-    <h1 class="mb-10">Netlify Platform Starter for Astro</h1>
-    <Markdown content={explainer} class="mb-10 text-lg" />
-    <p>
-        <a href="https://docs.netlify.com/frameworks/astro/" class="btn btn-lg sm:min-w-64">Read the Docs</a>
-    </p>
+<Layout title="Home">
+    <!-- Hero Section -->
+    <section class="bg-primary text-white py-16 sm:py-24">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-white mb-6">Welcome to the Parent School Association</h1>
+            <p class="text-xl sm:text-2xl text-blue-100 mb-8 max-w-3xl mx-auto">
+                Working together to create the best learning environment for our children.
+            </p>
+            <div class="flex flex-wrap gap-4 justify-center">
+                <a href="/volunteer" class="btn btn-lg btn-accent">Get Involved</a>
+                <a href="/events" class="btn btn-lg bg-white text-primary hover:bg-blue-50">Upcoming Events</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Highlights Section -->
+    <section class="section">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="section-title text-center">What We Do</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="card text-center">
+                    <div class="text-4xl mb-4">&#127891;</div>
+                    <h3 class="mb-3">Support Education</h3>
+                    <p class="text-text-light">We fund classroom supplies, technology upgrades, and enrichment programs that enhance our children's learning experience.</p>
+                </div>
+                <div class="card text-center">
+                    <div class="text-4xl mb-4">&#127881;</div>
+                    <h3 class="mb-3">Organize Events</h3>
+                    <p class="text-text-light">From family fun nights to fundraisers, we bring the school community together through memorable events throughout the year.</p>
+                </div>
+                <div class="card text-center">
+                    <div class="text-4xl mb-4">&#129309;</div>
+                    <h3 class="mb-3">Build Community</h3>
+                    <p class="text-text-light">We foster strong connections between parents, teachers, and staff to create a supportive network for every student.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Upcoming Events Preview -->
+    <section class="section bg-surface-dark">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="section-title text-center">Upcoming Events</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto">
+                <div class="card">
+                    <div class="text-sm text-primary font-semibold mb-2">March 15, 2026</div>
+                    <h3 class="mb-2">Spring Family Fun Night</h3>
+                    <p class="text-text-light">Join us for an evening of games, food, and fun for the whole family in the school gymnasium.</p>
+                </div>
+                <div class="card">
+                    <div class="text-sm text-primary font-semibold mb-2">April 5, 2026</div>
+                    <h3 class="mb-2">Annual Book Fair</h3>
+                    <p class="text-text-light">Browse hundreds of titles at our annual book fair. All proceeds go to the school library.</p>
+                </div>
+            </div>
+            <div class="text-center mt-8">
+                <a href="/events" class="btn">View All Events</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="section">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="section-title">Join Our Community</h2>
+            <p class="text-lg text-text-light mb-8 max-w-2xl mx-auto">
+                Every parent is a member of the PSA. Get involved and make a difference in your child's school experience.
+            </p>
+            <div class="flex flex-wrap gap-4 justify-center">
+                <a href="/volunteer" class="btn btn-lg">Volunteer Today</a>
+                <a href="/contact" class="btn btn-lg bg-white text-primary border-2 border-primary hover:bg-blue-50">Contact Us</a>
+            </div>
+        </div>
+    </section>
 </Layout>
